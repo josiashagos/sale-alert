@@ -89,7 +89,7 @@
       "url": "https://www.ssense.com/en-se/men/sale",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:11:14.162783",
-      "last_seen": "2026-12-02T04:08:27.872320"
+      "last_seen": "2026-12-02T14:16:57.224260"
     },
     "Boozt Men": {
       "active": true,
@@ -133,7 +133,7 @@
       "url": "https://www.sneakersnstuff.com/en-se/collections/sale",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:12:45.358962",
-      "last_seen": "2026-12-02T04:09:45.982188"
+      "last_seen": "2026-12-02T14:18:18.426126"
     },
     "Footish": {
       "active": true,
@@ -141,7 +141,7 @@
       "url": "https://www.footish.se/sneakers/nike/air-max-270-react",
       "description": "Upp till 80% rabatt",
       "first_seen": "2026-02-08T19:13:01.605809",
-      "last_seen": "2026-12-02T04:09:52.082868"
+      "last_seen": "2026-12-02T14:18:25.488895"
     },
     "Solebox": {
       "active": true,
@@ -149,7 +149,7 @@
       "url": "https://www.solebox.com/en-int/c/sale-2775",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:13:11.934887",
-      "last_seen": "2026-12-02T04:09:58.923824"
+      "last_seen": "2026-12-02T14:18:35.619097"
     },
     "Nike": {
       "active": true,
@@ -176,7 +176,7 @@
       "url": "https://www.oscarjacobson.com/en-eu/mens-clothing/suits/category/single-breasted/",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:14:39.904775",
-      "last_seen": "2026-12-02T04:10:29.242067"
+      "last_seen": "2026-12-02T14:19:05.782793"
     },
     "Brixtol Textiles": {
       "active": false,
@@ -209,10 +209,10 @@
     "END Clothing": {
       "active": true,
       "store_name": "END Clothing",
-      "url": "https://www.endclothing.com/collections/sale",
-      "description": "Upp till 50% rabatt",
+      "url": "https://www.endclothing.com/en-eu/collections/mens-sale",
+      "description": "Upp till 15% rabatt",
       "first_seen": "2026-02-08T19:53:43.383946",
-      "last_seen": "2026-12-02T04:08:19.574671"
+      "last_seen": "2026-12-02T14:16:48.515538"
     },
     "Boozt Herr": {
       "active": false,
@@ -229,7 +229,7 @@
       "url": "https://caliroots.com/products/dickies-glacier-view-puffer-irish-cream",
       "description": "Upp till 50% rabatt",
       "first_seen": "2026-02-08T19:54:54.814721",
-      "last_seen": "2026-12-02T04:09:27.826007"
+      "last_seen": "2026-12-02T14:17:58.015184"
     },
     "Très Bien": {
       "active": true,
@@ -237,7 +237,7 @@
       "url": "https://tres-bien.com/en-us/collections/sales",
       "description": "Upp till 70% rabatt",
       "first_seen": "2026-02-08T19:54:58.081471",
-      "last_seen": "2026-12-02T04:09:30.748043"
+      "last_seen": "2026-12-02T14:18:01.205254"
     },
     "Nike Herr": {
       "active": true,
@@ -245,7 +245,7 @@
       "url": "https://www.nike.com/se/w/man-rea-3yaepznik1",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:55:32.152234",
-      "last_seen": "2026-12-02T04:10:03.994810"
+      "last_seen": "2026-12-02T14:18:41.008032"
     },
     "Grandpa": {
       "active": true,
@@ -253,7 +253,7 @@
       "url": "https://www.grandpastore.com/se/summer-sale",
       "description": "Upp till 10% rabatt",
       "first_seen": "2026-02-08T19:56:26.626684",
-      "last_seen": "2026-12-02T04:10:17.670575"
+      "last_seen": "2026-12-02T14:18:55.239123"
     },
     "Åhléns Herr": {
       "active": true,
@@ -261,7 +261,7 @@
       "url": "https://www.ahlens.se/kampanj",
       "description": "Upp till 10% rabatt",
       "first_seen": "2026-02-10T08:03:16.898289",
-      "last_seen": "2026-12-02T04:09:42.854248"
+      "last_seen": "2026-12-02T14:18:14.855507"
     },
     "Samsøe Samsøe": {
       "active": false,
@@ -300,5 +300,5 @@
       "ended": "2026-12-02T04:07:40.640950"
     }
   },
-  "last_check": "2026-12-02T04:10:54.450543"
+  "last_check": "2026-12-02T14:19:31.785948"
 }
