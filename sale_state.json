@@ -89,7 +89,7 @@
       "url": "https://www.ssense.com/en-se/men/sale",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:11:14.162783",
-      "last_seen": "2026-12-13T06:43:22.597809"
+      "last_seen": "2026-12-13T22:42:29.911419"
     },
     "Boozt Men": {
       "active": true,
@@ -133,7 +133,7 @@
       "url": "https://www.sneakersnstuff.com/en-se/collections/sale",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:12:45.358962",
-      "last_seen": "2026-12-13T06:44:44.115397"
+      "last_seen": "2026-12-13T22:43:48.584479"
     },
     "Footish": {
       "active": true,
@@ -141,7 +141,7 @@
       "url": "https://www.footish.se/sneakers/nike/air-max-270-react",
       "description": "Upp till 80% rabatt",
       "first_seen": "2026-02-08T19:13:01.605809",
-      "last_seen": "2026-12-13T06:44:49.964570"
+      "last_seen": "2026-12-13T22:43:53.242791"
     },
     "Solebox": {
       "active": true,
@@ -149,7 +149,7 @@
       "url": "https://www.solebox.com/en-int/c/sale-2775",
       "description": "Upp till 30% rabatt",
       "first_seen": "2026-02-08T19:13:11.934887",
-      "last_seen": "2026-12-13T06:44:59.284884"
+      "last_seen": "2026-12-13T22:44:00.073880"
     },
     "Nike": {
       "active": true,
@@ -176,7 +176,7 @@
       "url": "https://www.oscarjacobson.com/en-eu/mens-clothing/suits/category/single-breasted/",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:14:39.904775",
-      "last_seen": "2026-12-13T06:45:28.050722"
+      "last_seen": "2026-12-13T22:44:28.768408"
     },
     "Brixtol Textiles": {
       "active": false,
@@ -212,7 +212,7 @@
       "url": "https://www.endclothing.com/se",
       "description": "Upp till 15% rabatt",
       "first_seen": "2026-02-08T19:53:43.383946",
-      "last_seen": "2026-12-13T06:43:14.528881"
+      "last_seen": "2026-12-13T22:42:21.330657"
     },
     "Boozt Herr": {
       "active": false,
@@ -229,7 +229,7 @@
       "url": "https://caliroots.com/products/dickies-glacier-view-puffer-irish-cream",
       "description": "Upp till 50% rabatt",
       "first_seen": "2026-02-08T19:54:54.814721",
-      "last_seen": "2026-12-13T06:44:25.824605"
+      "last_seen": "2026-12-13T22:43:30.279378"
     },
     "Très Bien": {
       "active": true,
@@ -237,7 +237,7 @@
       "url": "https://tres-bien.com/pages/winter-sale",
       "description": "Upp till 70% rabatt",
       "first_seen": "2026-02-08T19:54:58.081471",
-      "last_seen": "2026-12-13T06:44:28.745261"
+      "last_seen": "2026-12-13T22:43:33.570195"
     },
     "Nike Herr": {
       "active": true,
@@ -245,7 +245,7 @@
       "url": "https://www.nike.com/se/w/man-rea-3yaepznik1",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:55:32.152234",
-      "last_seen": "2026-12-13T06:45:04.098653"
+      "last_seen": "2026-12-13T22:44:05.204327"
     },
     "Grandpa": {
       "active": true,
@@ -253,7 +253,7 @@
       "url": "https://www.grandpastore.com/se/summer-sale",
       "description": "Upp till 10% rabatt",
       "first_seen": "2026-02-08T19:56:26.626684",
-      "last_seen": "2026-12-13T06:45:18.107561"
+      "last_seen": "2026-12-13T22:44:19.088227"
     },
     "Åhléns Herr": {
       "active": true,
@@ -261,7 +261,7 @@
       "url": "https://www.ahlens.se/dam/erbjudanden",
       "description": "Upp till 10% rabatt",
       "first_seen": "2026-02-10T08:03:16.898289",
-      "last_seen": "2026-12-13T06:44:40.854410"
+      "last_seen": "2026-12-13T22:43:45.326474"
     },
     "Samsøe Samsøe": {
       "active": false,
@@ -291,13 +291,14 @@
       "ended": "2026-07-31T18:17:59.920596"
     },
     "Uniqlo Herr": {
-      "active": true,
+      "active": false,
       "store_name": "Uniqlo Herr",
       "url": "https://www.uniqlo.com/se/sv/feature/limited-offers/women",
       "description": "REA pågår",
       "first_seen": "2026-11-08T14:08:59.344677",
-      "last_seen": "2026-12-13T06:42:35.410099"
+      "last_seen": "2026-12-13T06:42:35.410099",
+      "ended": "2026-12-13T22:41:41.013626"
     }
   },
-  "last_check": "2026-12-13T06:45:53.780783"
+  "last_check": "2026-12-13T22:44:55.150549"
 }
