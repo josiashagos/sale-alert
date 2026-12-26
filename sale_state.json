@@ -89,7 +89,7 @@
       "url": "https://www.ssense.com/en-se/men/sale",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:11:14.162783",
-      "last_seen": "2026-12-25T21:49:01.544829"
+      "last_seen": "2026-12-26T14:01:35.664050"
     },
     "Boozt Men": {
       "active": true,
@@ -133,7 +133,7 @@
       "url": "https://www.sneakersnstuff.com/en-se/collections/sale",
       "description": "Upp till 70% rabatt",
       "first_seen": "2026-02-08T19:12:45.358962",
-      "last_seen": "2026-12-25T21:50:20.645904"
+      "last_seen": "2026-12-26T14:02:52.998604"
     },
     "Footish": {
       "active": true,
@@ -141,7 +141,7 @@
       "url": "https://www.footish.se/sneakers/nike/air-max-270-react",
       "description": "Upp till 80% rabatt",
       "first_seen": "2026-02-08T19:13:01.605809",
-      "last_seen": "2026-12-25T21:50:25.704803"
+      "last_seen": "2026-12-26T14:03:02.173176"
     },
     "Solebox": {
       "active": true,
@@ -149,7 +149,7 @@
       "url": "https://www.solebox.com/c/sale-2775",
       "description": "Upp till 20% rabatt",
       "first_seen": "2026-02-08T19:13:11.934887",
-      "last_seen": "2026-12-25T21:50:33.017808"
+      "last_seen": "2026-12-26T14:03:11.118008"
     },
     "Nike": {
       "active": true,
@@ -176,7 +176,7 @@
       "url": "https://www.oscarjacobson.com/en-eu/mens-clothing/suits/category/single-breasted/",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:14:39.904775",
-      "last_seen": "2026-12-25T21:51:44.997058"
+      "last_seen": "2026-12-26T14:03:39.813470"
     },
     "Brixtol Textiles": {
       "active": false,
@@ -212,7 +212,7 @@
       "url": "https://www.endclothing.com/se",
       "description": "Upp till 15% rabatt",
       "first_seen": "2026-02-08T19:53:43.383946",
-      "last_seen": "2026-12-25T21:48:52.802532"
+      "last_seen": "2026-12-26T14:01:27.878015"
     },
     "Boozt Herr": {
       "active": false,
@@ -229,7 +229,7 @@
       "url": "https://caliroots.com/products/dickies-glacier-view-puffer-irish-cream",
       "description": "REA pågår",
       "first_seen": "2026-02-08T19:54:54.814721",
-      "last_seen": "2026-12-25T21:50:01.911144"
+      "last_seen": "2026-12-26T14:02:35.060764"
     },
     "Très Bien": {
       "active": true,
@@ -237,7 +237,7 @@
       "url": "https://tres-bien.com/pages/winter-sale",
       "description": "Upp till 70% rabatt",
       "first_seen": "2026-02-08T19:54:58.081471",
-      "last_seen": "2026-12-25T21:50:05.098158"
+      "last_seen": "2026-12-26T14:02:37.871019"
     },
     "Nike Herr": {
       "active": true,
@@ -245,7 +245,7 @@
       "url": "https://www.nike.com/se/w/man-rea-3yaepznik1",
       "description": "Upp till 19% rabatt",
       "first_seen": "2026-02-08T19:55:32.152234",
-      "last_seen": "2026-12-25T21:50:37.711697"
+      "last_seen": "2026-12-26T14:03:15.987861"
     },
     "Grandpa": {
       "active": true,
@@ -253,7 +253,7 @@
       "url": "https://www.grandpastore.com/se/summer-sale",
       "description": "Upp till 10% rabatt",
       "first_seen": "2026-02-08T19:56:26.626684",
-      "last_seen": "2026-12-25T21:51:34.773623"
+      "last_seen": "2026-12-26T14:03:29.447346"
     },
     "Åhléns Herr": {
       "active": true,
@@ -261,7 +261,7 @@
       "url": "https://www.ahlens.se/rea",
       "description": "Upp till 70% rabatt",
       "first_seen": "2026-02-10T08:03:16.898289",
-      "last_seen": "2026-12-25T21:50:17.433926"
+      "last_seen": "2026-12-26T14:02:50.018663"
     },
     "Samsøe Samsøe": {
       "active": true,
@@ -269,7 +269,7 @@
       "url": "javascript:TogglePage(this, 'coiPage-3');",
       "description": "Upp till 40% rabatt",
       "first_seen": "2026-03-23T08:04:47.302902",
-      "last_seen": "2026-12-25T21:48:30.267163"
+      "last_seen": "2026-12-26T14:01:07.029589"
     },
     "Norse Projects": {
       "active": false,
@@ -299,5 +299,5 @@
       "ended": "2026-12-22T14:51:27.789218"
     }
   },
-  "last_check": "2026-12-25T21:52:10.467757"
+  "last_check": "2026-12-26T14:04:05.876528"
 }
